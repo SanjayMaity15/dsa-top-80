@@ -105,3 +105,20 @@ function checkPalindrome(n){
 }
 
 // console.log(checkPalindrome(121))
+
+
+// 9
+
+function armstrongNumber(n){
+    let temp = n;
+    let total = 0
+    while(n !== 0){
+        let digit = n % 10;
+        total += Math.pow(digit, 3)
+        n = Math.floor(n / 10)
+    }
+
+    return temp === total
+}
+
+// console.log(armstrongNumber(153))
