@@ -29,4 +29,32 @@ function lcmOfTwoNumber(num1, num2) {
     return (num1 * num2) / gcd(num1, num2)
 }
 
-console.log(lcmOfTwoNumber(12, 45))
+// console.log(lcmOfTwoNumber(12, 45))
+
+
+// 3
+
+function checkPrime(n){
+    if(n < 2){
+        return false
+    }
+
+    for(let i = 2; i <= n / 2;i++){
+        if(n % i === 0){
+            return false
+        }
+    }
+
+    return n
+}
+
+// console.log(checkPrime(4))
+
+// 4 
+
+for(let i = 45; i <= 345; i++){
+    let ans = checkPrime(i)    
+    if(ans){
+        console.log(ans)
+    }
+}
