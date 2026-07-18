@@ -55,6 +55,19 @@ function checkPrime(n){
 for(let i = 45; i <= 345; i++){
     let ans = checkPrime(i)    
     if(ans){
-        console.log(ans)
+        // console.log(ans)
     }
 }
+
+
+// 5 
+
+function factors(n){
+    for(let i = 1; i <= n; i++){
+        if(n % i === 0){
+            console.log(i)
+        }
+    }
+}
+
+factors(23)
