@@ -123,6 +123,7 @@ function armstrongNumber(n){
 
 // console.log(armstrongNumber(153))
 
+// 10
 
 function factorial(n){
     let fact = 1;
@@ -135,3 +136,76 @@ function factorial(n){
 }
 
 // console.log(factorial(6))
+
+
+// 11
+
+function fibonacciSeries(n){
+    let a = 0;
+    let b = 1;
+
+
+    for(let i = 0; i < n; i++){
+        console.log(a)
+        let next = a + b;
+        a = b;
+        b = next;
+    }
+}
+
+// fibonacciSeries(10)
+
+// 12
+
+function nthFibonacci(n){
+    let a = 0;
+    let b = 1;
+
+
+    for(let i = 1; i < n; i++){
+        
+        let next = a + b;
+        a = b;
+        b = next;
+    }
+
+    return a
+}
+
+// console.log(nthFibonacci(10))
+
+// 13
+
+function sumofDigits(n){
+   
+    let total = 0
+    while(n !== 0){
+        let digit = n % 10;
+        total += digit
+        n = Math.floor(n / 10)
+    }
+
+    return total
+}
+
+
+// console.log(sumofDigits(123))
+
+// 14
+function sumofDigits(n){
+   
+    let total = 0
+    while(n !== 0){
+        let digit = n % 10;
+        total += 1
+        n = Math.floor(n / 10)
+    }
+
+    return total
+}
+
+
+console.log(sumofDigits(1234))
+
+// console.log(sumofDigits(123))
+
